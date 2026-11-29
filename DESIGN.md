@@ -24,11 +24,13 @@ The 440px height breakpoint switches to the glance layout. Center the timer
 and its action row as one group, with a small gap between them; do not stretch
 that gap when the window grows. Only the display shrinks/scrolls for long titles
 so ±5 min, Reset and Pomodoro stay visible. Compact text also responds to height.
-Completed Pomodoros live in a separate 28px footer at the window's bottom edge
-at every height. Keep it borderless, without a Today label or visible total.
+Completed Pomodoros live in a separate 28px footer at the window's bottom edge.
+Keep it borderless, without a Today label or visible total.
 Tomatoes sit at the far right with 0.3 opacity, brightening only on hover/focus.
-Show up to five and a +N remainder; reserve the same space at zero in Pomodoro
-mode so sessions never overlap the content or cause the timer to jump.
+Show up to five and a +N remainder; above 220px of height, reserve the same
+space at zero in Pomodoro mode so sessions never overlap the content or cause
+the timer to jump. Up to 220px the footer shrinks to 18px and collapses at zero,
+because the timer boxes need that height more than a stable footer.
 
 ## 5. Components
 Existing shared primitives: `.unit` number/label glass tiles; primary, ghost

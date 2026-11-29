@@ -886,8 +886,12 @@ button:focus-visible, input:focus-visible, select:focus-visible {
   #checkUpdates { display: block; }
 }
 
-/* A 160px widget still reserves the full 28px Pomodoro footer. */
+/* Short widgets (about 150px) keep the timer boxes whole: the Pomodoro footer
+   collapses while today's pile is empty and shrinks to 18px once it has one. */
 @media (max-height: 220px) {
+  .pomo-shelf { flex-basis: 18px; height: 18px; padding: 0 6px 1px; }
+  .pomo-shelf:not(:has(.pomo-t)) { display: none; }
+  .pomo-t { flex-basis: 17px; width: 17px; height: 17px; font-size: 11px; border-radius: 4px; }
   :root { --titlebar-h: 32px; }
   html, body { overflow: hidden; }
   .titlebar { gap: 0.35rem; padding-left: 0.6rem; }

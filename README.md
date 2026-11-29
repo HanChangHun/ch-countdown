@@ -90,6 +90,11 @@ Outputs:
 
 [MIT](LICENSE) © 2026 [HanChangHun](https://github.com/HanChangHun)
 
+## 0.2.9
+
+- Keep the timer boxes whole in widgets about 150px tall: up to 220px of height, the Pomodoro footer collapses while today's pile is empty and shrinks to 18px once it has one.
+- First release signed with the rotated updater key; copies of 0.2.8 or older need a one-time manual reinstall.
+
 ## 0.2.8
 
 - Hide the widget from Alt+Tab and the taskbar while retaining FancyZones support.
